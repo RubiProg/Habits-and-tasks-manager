@@ -1,4 +1,4 @@
-# Gestor de Tareas y Hábitos — Proyecto Final Python Ucademy
+# Gestor de Tareas y Hábitos — Proyecto Python 
 
 ## ¿Cómo ejecutar?
 
